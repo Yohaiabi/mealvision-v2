@@ -91,7 +91,7 @@ export function detectVideo(file: Blob, name = 'video.mp4') {
 }
 
 export function suggestMeals(ingredients: string[], diets: Diet[], mealType: MealType | null) {
-  return request<{ meals: Meal[] }>('/api/meals', {
+  return request<{ meals: Meal[]; ignored?: string[] }>('/api/meals', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ ingredients, diets, meal_type: mealType }),

@@ -18,8 +18,8 @@ import {
   type Meal,
   type MealType,
 } from '../lib/api'
-import { CLASSES } from '../lib/classes'
-import { button, field } from '../lib/ui'
+import { IngredientInput } from '../components/IngredientInput'
+import { button } from '../lib/ui'
 
 type Media = {
   id: number
@@ -45,7 +45,6 @@ export default function Identify() {
   const [selectedId, setSelectedId] = useState<number | null>(null)
   const [manual, setManual] = useState<string[]>([])
   const [removed, setRemoved] = useState<Set<string>>(new Set())
-  const [draft, setDraft] = useState('')
   const [hovered, setHovered] = useState<string | null>(null)
   const [dragging, setDragging] = useState(false)
 
@@ -54,6 +53,8 @@ export default function Identify() {
   const [meals, setMeals] = useState<{
     status: 'idle' | 'loading' | 'done' | 'error'
     items: Meal[]
+    /** Entries the recipe model left out because they are not food. */
+    ignored?: string[]
     error?: string
     /** The ingredient list the current results were written for. */
     basis?: string
@@ -170,7 +171,6 @@ export default function Identify() {
       return next
     })
     setManual((current) => (current.includes(label) ? current : [...current, label]))
-    setDraft('')
   }
 
   function removeIngredient(label: string) {
@@ -234,7 +234,7 @@ export default function Identify() {
         [...diets],
         mealType,
       )
-      setMeals({ status: 'done', items: result.meals, basis })
+      setMeals({ status: 'done', items: result.meals, ignored: result.ignored ?? [], basis })
     } catch (error) {
       setMeals({
         status: 'error',
@@ -468,35 +468,7 @@ export default function Identify() {
               </ul>
             )}
 
-            <form
-              className="mt-4 flex gap-2"
-              onSubmit={(event) => {
-                event.preventDefault()
-                addIngredient(draft)
-              }}
-            >
-              <label htmlFor="add-ingredient" className="sr-only">
-                Add an ingredient
-              </label>
-              <input
-                id="add-ingredient"
-                list="known-ingredients"
-                value={draft}
-                onChange={(event) => setDraft(event.target.value)}
-                placeholder="Add an ingredient, e.g. onion"
-                maxLength={40}
-                autoComplete="off"
-                className={field}
-              />
-              <datalist id="known-ingredients">
-                {CLASSES.map((name) => (
-                  <option key={name} value={name} />
-                ))}
-              </datalist>
-              <button type="submit" className={button.onPlate} disabled={!cleanIngredient(draft)}>
-                Add
-              </button>
-            </form>
+            <IngredientInput exclude={rows.map((row) => row.label)} onAdd={addIngredient} />
 
             <fieldset className="mt-8">
               <legend className="font-bold">Meal</legend>
@@ -582,6 +554,12 @@ export default function Identify() {
               {stale && (
                 <p className="mt-3 font-medium text-ink-soft">
                   Your list or preferences changed since these were written.
+                </p>
+              )}
+              {!!meals.ignored?.length && (
+                <p className="mt-3 font-medium text-ink-soft">
+                  Left out because {meals.ignored.length === 1 ? 'it is' : 'they are'} not food:{' '}
+                  <span className="font-bold text-ink">{meals.ignored.join(', ')}</span>.
                 </p>
               )}
               <div className="mt-6 space-y-5">

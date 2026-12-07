@@ -83,6 +83,10 @@ class Meal(BaseModel):
 
 class MealsResponse(BaseModel):
     meals: list[Meal]
+    ignored: list[str] = Field(
+        default_factory=list,
+        description="Entries from the user's list that are not food and were left out",
+    )
 
 
 # ---------- Contact ----------

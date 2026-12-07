@@ -12,7 +12,7 @@ Valley College, originally built together with Jeries Qanaza.
 
 ```
 backend/    FastAPI service: detection, recipes, meal photos
-frontend/   React + Vite + TypeScript app (in progress)
+frontend/   React + Vite + TypeScript + Tailwind app
 ```
 
 ## Backend
@@ -40,3 +40,28 @@ Interactive API docs: http://localhost:8000/docs
 | `GET /health`, `GET /health/deep` | Liveness and full dependency check |
 
 Run the tests with `pytest`.
+
+## Frontend
+
+Requires Node 20 or newer.
+
+```
+cd frontend
+npm install
+copy .env.example .env          # points the app at http://localhost:8000
+npm run dev
+```
+
+The app opens on http://localhost:5173 and expects the backend to be running.
+`npm run build` type-checks and writes the static site to `frontend/dist`.
+
+| Page | Purpose |
+|---|---|
+| `/` | What the project does, shown with real model output |
+| `/identify` | Add a photo or video, correct the ingredient list, get meals |
+| `/about` | How the system works and what it cannot do |
+| `/contact` | Contact form |
+
+The sample photo and meal picture in `frontend/src/assets` are AI-generated
+(FLUX.1 schnell). The detections and recipe shown with them are the system's
+real output for that photo.

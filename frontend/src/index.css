@@ -1,0 +1,128 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque/standard.css';
+
+@theme {
+  --font-sans: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Ground: the cover of the guide */
+  --color-forest-950: #0f2116;
+  --color-forest-900: #17301f;
+  --color-forest-800: #1f3f2a;
+  --color-forest-700: #2c5539;
+  --color-moss: #b9cbb0;
+
+  /* Plates: every working surface */
+  --color-plate: #e4ecdb;
+  --color-plate-light: #f1f5ea;
+  --color-plate-dark: #cfdcc3;
+  --color-ink: #17301f;
+  --color-ink-soft: #3f5a46;
+
+  /* Vermilion marks what the model found; saffron is the one primary action */
+  --color-vermilion: #c8402b;
+  --color-vermilion-deep: #9c2c1a;
+  --color-saffron: #f2c94c;
+  --color-saffron-deep: #dcb02e;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-forest-900);
+    color-scheme: dark;
+    scrollbar-color: var(--color-forest-700) var(--color-forest-950);
+  }
+  body {
+    font-family: var(--font-sans);
+    font-optical-sizing: auto;
+    color: var(--color-plate);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-saffron);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-saffron);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .on-plate :focus-visible {
+    outline-color: var(--color-ink);
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  a {
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 0.08em;
+  }
+  input,
+  textarea {
+    caret-color: var(--color-vermilion);
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+@utility display {
+  font-weight: 800;
+  font-stretch: 96%;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+}
+
+@utility figures {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Leader lines draw outward from each specimen, then its tag settles in. */
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes tag-in {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+    translate: 0 6px;
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    translate: 0 0;
+  }
+}
+@keyframes pulse-soft {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .leader {
+    stroke-dasharray: 1;
+    animation: draw-line 0.9s var(--ease-out-expo) backwards;
+  }
+  .leader-tag {
+    animation: tag-in 0.6s var(--ease-out-expo) backwards;
+  }
+  .shimmer {
+    animation: pulse-soft 1.4s ease-in-out infinite;
+  }
+}

@@ -1,0 +1,91 @@
+{
+ "detections": [
+  {
+   "label": "banana",
+   "confidence": 0.864,
+   "box": {
+    "x1": 0.285,
+    "y1": 0.0852,
+    "x2": 0.7883,
+    "y2": 0.4367
+   }
+  },
+  {
+   "label": "avocado",
+   "confidence": 0.832,
+   "box": {
+    "x1": 0.1631,
+    "y1": 0.3897,
+    "x2": 0.3561,
+    "y2": 0.6207
+   }
+  },
+  {
+   "label": "egg",
+   "confidence": 0.711,
+   "box": {
+    "x1": 0.483,
+    "y1": 0.5471,
+    "x2": 0.5981,
+    "y2": 0.6707
+   }
+  },
+  {
+   "label": "egg",
+   "confidence": 0.613,
+   "box": {
+    "x1": 0.5307,
+    "y1": 0.7263,
+    "x2": 0.6414,
+    "y2": 0.8591
+   }
+  },
+  {
+   "label": "bell pepper",
+   "confidence": 0.448,
+   "box": {
+    "x1": 0.2469,
+    "y1": 0.6811,
+    "x2": 0.4626,
+    "y2": 0.9056
+   }
+  },
+  {
+   "label": "strawberry",
+   "confidence": 0.385,
+   "box": {
+    "x1": 0.3681,
+    "y1": 0.5352,
+    "x2": 0.4703,
+    "y2": 0.648
+   }
+  }
+ ],
+ "meal": {
+  "name": "Avocado Toast with Fried Egg and Bell Pepper",
+  "description": "A simple and satisfying breakfast featuring creamy avocado, a perfectly fried egg, and a hint of fresh bell pepper.",
+  "minutes": 15,
+  "difficulty": "easy",
+  "ingredients_used": [
+   "avocado",
+   "egg",
+   "bell pepper",
+   "onion"
+  ],
+  "extra_ingredients": [
+   "bread"
+  ],
+  "steps": [
+   "Toast two slices of bread.",
+   "Mash half an avocado with a fork, season with salt and pepper.",
+   "Spread mashed avocado on toast.",
+   "Finely dice a small piece of onion and bell pepper.",
+   "Heat a little oil in a non-stick pan over medium heat.",
+   "Fry one egg per slice of toast until desired doneness.",
+   "While the egg is frying, sauté the diced onion and bell pepper in the same pan for 2-3 minutes until slightly softened.",
+   "Place a fried egg on top of each avocado toast.",
+   "Top with the sautéed onion and bell pepper mixture.",
+   "Serve immediately."
+  ]
+ }
+}

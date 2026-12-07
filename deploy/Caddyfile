@@ -1,0 +1,10 @@
+{$API_DOMAIN} {
+	encode gzip
+
+	# A little above the API's own 30 MB video limit, so its error message is the one people see.
+	request_body {
+		max_size 35MB
+	}
+
+	reverse_proxy api:8000
+}

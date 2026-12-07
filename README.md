@@ -12,6 +12,7 @@ Valley College, originally built together with Jeries Qanaza.
 
 ```
 backend/    FastAPI service: detection, recipes, meal photos
+deploy/     Docker Compose and Caddy setup for the API server
 frontend/   React + Vite + TypeScript + Tailwind app
 ```
 
@@ -65,3 +66,7 @@ The app opens on http://localhost:5173 and expects the backend to be running.
 The sample photo and meal picture in `frontend/src/assets` are AI-generated
 (FLUX.1 schnell). The detections and recipe shown with them are the system's
 real output for that photo.
+
+## Deployment
+
+See [deploy/README.md](deploy/README.md).

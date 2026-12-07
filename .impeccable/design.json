@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T22:56:08.794Z",
+  "title": "Design System: MealVision",
+  "extensions": {
+    "colorMeta": {
+      "forest-950": {
+        "role": "neutral",
+        "displayName": "Forest 950",
+        "canonical": "#0f2116",
+        "tonalRamp": [
+          "oklch(15% 0.016 156)",
+          "oklch(27% 0.024 156)",
+          "oklch(39% 0.030 156)",
+          "oklch(51% 0.032 156)",
+          "oklch(63% 0.032 156)",
+          "oklch(75% 0.028 156)",
+          "oklch(86% 0.022 156)",
+          "oklch(95% 0.016 156)"
+        ]
+      },
+      "forest-900": {
+        "role": "neutral",
+        "displayName": "Forest 900",
+        "canonical": "#17301f",
+        "tonalRamp": [
+          "oklch(15% 0.022 153)",
+          "oklch(27% 0.033 153)",
+          "oklch(39% 0.041 153)",
+          "oklch(51% 0.044 153)",
+          "oklch(63% 0.043 153)",
+          "oklch(75% 0.039 153)",
+          "oklch(86% 0.031 153)",
+          "oklch(95% 0.022 153)"
+        ]
+      },
+      "forest-800": {
+        "role": "neutral",
+        "displayName": "Forest 800",
+        "canonical": "#1f3f2a",
+        "tonalRamp": [
+          "oklch(15% 0.026 154)",
+          "oklch(27% 0.040 154)",
+          "oklch(39% 0.049 154)",
+          "oklch(51% 0.053 154)",
+          "oklch(63% 0.052 154)",
+          "oklch(75% 0.046 154)",
+          "oklch(86% 0.037 154)",
+          "oklch(95% 0.026 154)"
+        ]
+      },
+      "forest-700": {
+        "role": "neutral",
+        "displayName": "Forest 700",
+        "canonical": "#2c5539",
+        "tonalRamp": [
+          "oklch(15% 0.032 153)",
+          "oklch(27% 0.050 153)",
+          "oklch(39% 0.061 153)",
+          "oklch(51% 0.066 153)",
+          "oklch(63% 0.065 153)",
+          "oklch(75% 0.058 153)",
+          "oklch(86% 0.046 153)",
+          "oklch(95% 0.032 153)"
+        ]
+      },
+      "moss": {
+        "role": "neutral",
+        "displayName": "Moss",
+        "canonical": "#b9cbb0",
+        "tonalRamp": [
+          "oklch(15% 0.020 135)",
+          "oklch(27% 0.031 135)",
+          "oklch(39% 0.038 135)",
+          "oklch(51% 0.042 135)",
+          "oklch(63% 0.041 135)",
+          "oklch(75% 0.037 135)",
+          "oklch(86% 0.029 135)",
+          "oklch(95% 0.020 135)"
+        ]
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Plate",
+        "canonical": "#e4ecdb",
+        "tonalRamp": [
+          "oklch(15% 0.012 128)",
+          "oklch(27% 0.018 128)",
+          "oklch(39% 0.022 128)",
+          "oklch(51% 0.024 128)",
+          "oklch(63% 0.024 128)",
+          "oklch(75% 0.021 128)",
+          "oklch(86% 0.017 128)",
+          "oklch(95% 0.012 128)"
+        ]
+      },
+      "plate-light": {
+        "role": "neutral",
+        "displayName": "Plate Light",
+        "canonical": "#f1f5ea",
+        "tonalRamp": [
+          "oklch(15% 0.010 123)",
+          "oklch(27% 0.015 123)",
+          "oklch(39% 0.018 123)",
+          "oklch(51% 0.020 123)",
+          "oklch(63% 0.020 123)",
+          "oklch(75% 0.017 123)",
+          "oklch(86% 0.014 123)",
+          "oklch(95% 0.010 123)"
+        ]
+      },
+      "plate-dark": {
+        "role": "neutral",
+        "displayName": "Plate Dark",
+        "canonical": "#cfdcc3",
+        "tonalRamp": [
+          "oklch(15% 0.018 130)",
+          "oklch(27% 0.027 130)",
+          "oklch(39% 0.033 130)",
+          "oklch(51% 0.036 130)",
+          "oklch(63% 0.036 130)",
+          "oklch(75% 0.032 130)",
+          "oklch(86% 0.025 130)",
+          "oklch(95% 0.018 130)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#17301f",
+        "tonalRamp": [
+          "oklch(15% 0.022 153)",
+          "oklch(27% 0.033 153)",
+          "oklch(39% 0.041 153)",
+          "oklch(51% 0.044 153)",
+          "oklch(63% 0.043 153)",
+          "oklch(75% 0.039 153)",
+          "oklch(86% 0.031 153)",
+          "oklch(95% 0.022 153)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#3f5a46",
+        "tonalRamp": [
+          "oklch(15% 0.022 152)",
+          "oklch(27% 0.035 152)",
+          "oklch(39% 0.042 152)",
+          "oklch(51% 0.046 152)",
+          "oklch(63% 0.045 152)",
+          "oklch(75% 0.040 152)",
+          "oklch(86% 0.032 152)",
+          "oklch(95% 0.022 152)"
+        ]
+      },
+      "vermilion": {
+        "role": "secondary",
+        "displayName": "Vermilion",
+        "canonical": "#c8402b",
+        "tonalRamp": [
+          "oklch(15% 0.086 32)",
+          "oklch(27% 0.132 32)",
+          "oklch(39% 0.162 32)",
+          "oklch(51% 0.175 32)",
+          "oklch(63% 0.172 32)",
+          "oklch(75% 0.153 32)",
+          "oklch(86% 0.122 32)",
+          "oklch(95% 0.086 32)"
+        ]
+      },
+      "vermilion-deep": {
+        "role": "secondary",
+        "displayName": "Deep Vermilion",
+        "canonical": "#9c2c1a",
+        "tonalRamp": [
+          "oklch(15% 0.073 32)",
+          "oklch(27% 0.113 32)",
+          "oklch(39% 0.139 32)",
+          "oklch(51% 0.150 32)",
+          "oklch(63% 0.148 32)",
+          "oklch(75% 0.132 32)",
+          "oklch(86% 0.104 32)",
+          "oklch(95% 0.073 32)"
+        ]
+      },
+      "saffron": {
+        "role": "primary",
+        "displayName": "Saffron",
+        "canonical": "#f2c94c",
+        "tonalRamp": [
+          "oklch(15% 0.071 90)",
+          "oklch(27% 0.109 90)",
+          "oklch(39% 0.134 90)",
+          "oklch(51% 0.146 90)",
+          "oklch(63% 0.143 90)",
+          "oklch(75% 0.128 90)",
+          "oklch(86% 0.101 90)",
+          "oklch(95% 0.071 90)"
+        ]
+      },
+      "saffron-deep": {
+        "role": "primary",
+        "displayName": "Deep Saffron",
+        "canonical": "#dcb02e",
+        "tonalRamp": [
+          "oklch(15% 0.071 89)",
+          "oklch(27% 0.109 89)",
+          "oklch(39% 0.134 89)",
+          "oklch(51% 0.145 89)",
+          "oklch(63% 0.143 89)",
+          "oklch(75% 0.127 89)",
+          "oklch(86% 0.101 89)",
+          "oklch(95% 0.071 89)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The home page headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles and section headings, 2.25rem to 3.75rem by breakpoint."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Step headings, definition terms and meal names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions, captions and helper text."
+      },
+      "body-lg": {
+        "displayName": "Body Large",
+        "purpose": "Long-form reading on the About page and definition text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Confidence figures, meal metadata, chip text and form hints, with tabular numerals."
+      }
+    },
+    "shadows": [
+      {
+        "name": "hero-plate-drop",
+        "value": "0 30px 60px -30px rgb(0 0 0 / 0.7)",
+        "purpose": "Lifts the home page specimen plate off the forest ground. Used once."
+      },
+      {
+        "name": "primary-button-edge",
+        "value": "0 10px 24px -12px rgb(0 0 0 / 0.6)",
+        "purpose": "Short, soft cast shadow under the primary button."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Easing for leader lines and tag entrances."
+      },
+      {
+        "name": "draw-line",
+        "value": "0.9s var(--ease-out-expo) backwards; stroke-dashoffset 1 to 0",
+        "purpose": "Leader lines draw outward from each specimen, staggered 0.16s from 0.35s."
+      },
+      {
+        "name": "tag-in",
+        "value": "0.6s var(--ease-out-expo) backwards; opacity 0 to 1, blur 6px to 0, translate 0 6px to 0",
+        "purpose": "Specimen tags settle in after their line, staggered 0.16s from 0.75s."
+      },
+      {
+        "name": "pulse-soft",
+        "value": "1.4s ease-in-out infinite; opacity to 0.45 at 50%",
+        "purpose": "Loading placeholders for recipes and meal pictures."
+      },
+      {
+        "name": "control-transition",
+        "value": "200ms ease-out on background-color, color, translate, box-shadow",
+        "purpose": "Button state changes; pressed buttons shift down 1px."
+      },
+      {
+        "name": "state-fade",
+        "value": "150ms to 200ms on color and opacity",
+        "purpose": "Toggles, list row hover, navigation links and dimming of detection boxes."
+      },
+      {
+        "name": "photo-fade",
+        "value": "500ms opacity",
+        "purpose": "Meal pictures fade in once loaded."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion: no-preference)",
+        "purpose": "The draw-line, tag-in and pulse-soft animations run only inside this guard."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one saffron action on a view: identify, suggest meals, send.",
+      "html": "<button class=\"ds-btn-primary\">Identify my ingredients <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 9999px; font-family: var(--font-sans); font-size: 16px; font-weight: 600; cursor: pointer; text-decoration: none; transition: background-color 0.2s ease-out, color 0.2s ease-out, translate 0.2s ease-out, box-shadow 0.2s ease-out; background: var(--color-saffron); color: var(--color-ink); padding: 12px 24px; border: none; box-shadow: 0 10px 24px -12px rgb(0 0 0 / 0.6); } .ds-btn-primary:hover { background: #f6d468; } .ds-btn-primary:active { translate: 0 1px; } .ds-btn-primary:focus-visible { outline: 3px solid var(--color-saffron); outline-offset: 3px; } .ds-btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }"
+    },
+    {
+      "name": "On-Plate Button",
+      "kind": "button",
+      "refersTo": "button-on-plate",
+      "description": "Secondary action on a pale plate: use the camera, add, try again.",
+      "html": "<div class=\"ds-plate-bg\"><button class=\"ds-btn-on-plate\">Use the camera</button></div>",
+      "css": ".ds-plate-bg { background: var(--color-plate); padding: 24px; border-radius: 12px; } .ds-btn-on-plate { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 9999px; font-family: var(--font-sans); font-size: 16px; font-weight: 600; cursor: pointer; text-decoration: none; transition: background-color 0.2s ease-out, color 0.2s ease-out, translate 0.2s ease-out, box-shadow 0.2s ease-out; background: transparent; color: var(--color-ink); padding: 10px 20px; border: 2px solid var(--color-ink); } .ds-btn-on-plate:hover { background: var(--color-ink); color: var(--color-plate-light); } .ds-btn-on-plate:active { translate: 0 1px; } .ds-btn-on-plate:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }"
+    },
+    {
+      "name": "On-Forest Button",
+      "kind": "button",
+      "refersTo": "button-on-forest",
+      "description": "Secondary action on the dark ground.",
+      "html": "<div class=\"ds-forest-bg\"><button class=\"ds-btn-on-forest\">Read the full write-up <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button></div>",
+      "css": ".ds-forest-bg { background: var(--color-forest-950); padding: 24px; border-radius: 12px; } .ds-btn-on-forest { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 9999px; font-family: var(--font-sans); font-size: 16px; font-weight: 600; cursor: pointer; text-decoration: none; transition: background-color 0.2s ease-out, color 0.2s ease-out, translate 0.2s ease-out, box-shadow 0.2s ease-out; background: transparent; color: var(--color-plate-light); padding: 10px 20px; border: 2px solid var(--color-moss); } .ds-btn-on-forest:hover { border-color: var(--color-plate-light); background: var(--color-forest-800); } .ds-btn-on-forest:active { translate: 0 1px; } .ds-btn-on-forest:focus-visible { outline: 3px solid var(--color-saffron); outline-offset: 3px; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Lowest-weight action on a plate, an underlined text button.",
+      "html": "<div class=\"ds-quiet-bg\"><button class=\"ds-btn-quiet\">No photo to hand? Try the sample</button></div>",
+      "css": ".ds-quiet-bg { background: var(--color-plate-light); padding: 24px; border-radius: 6px; } .ds-btn-quiet { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 9999px; font-family: var(--font-sans); font-size: 16px; font-weight: 600; cursor: pointer; text-decoration: none; transition: background-color 0.2s ease-out, color 0.2s ease-out, translate 0.2s ease-out, box-shadow 0.2s ease-out; background: transparent; border: none; color: var(--color-ink-soft); padding: 8px 12px; text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 0.08em; } .ds-btn-quiet:hover { color: var(--color-ink); } .ds-btn-quiet:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Text input and textarea on a plate, with a bold label above.",
+      "html": "<div class=\"ds-field-bg\"><label class=\"ds-field-label\" for=\"ds-field-demo\">Your name</label><input id=\"ds-field-demo\" class=\"ds-field\" placeholder=\"Add an ingredient, e.g. onion\"></div>",
+      "css": ".ds-field-bg { background: var(--color-plate); padding: 24px; border-radius: 12px; font-family: var(--font-sans); } .ds-field-label { display: block; margin-bottom: 6px; font-weight: 700; color: var(--color-ink); } .ds-field { width: 100%; border-radius: 6px; border: 2px solid var(--color-ink-soft); background: var(--color-plate-light); padding: 10px 14px; color: var(--color-ink); caret-color: var(--color-vermilion); font: inherit; } .ds-field::placeholder { color: color-mix(in oklab, var(--color-ink-soft) 80%, transparent); } .ds-field:focus, .ds-field:focus-visible { border-color: var(--color-ink); outline: none; box-shadow: 0 0 0 3px var(--color-saffron); }"
+    },
+    {
+      "name": "Toggle Chip",
+      "kind": "chip",
+      "refersTo": "toggle",
+      "description": "Pressable pill for meal type and diet.",
+      "html": "<div class=\"ds-toggle-bg\"><button class=\"ds-toggle\" aria-pressed=\"false\">breakfast</button><button class=\"ds-toggle\" aria-pressed=\"true\">dinner</button><button class=\"ds-toggle\" aria-pressed=\"false\">snack</button></div>",
+      "css": ".ds-toggle-bg { background: var(--color-plate); padding: 24px; border-radius: 12px; display: flex; flex-wrap: wrap; gap: 8px; } .ds-toggle { border-radius: 9999px; border: 2px solid color-mix(in oklab, var(--color-ink-soft) 60%, transparent); background: transparent; padding: 6px 14px; font-family: var(--font-sans); font-size: 16px; font-weight: 500; text-transform: capitalize; color: var(--color-ink); cursor: pointer; transition: color 0.15s, background-color 0.15s, border-color 0.15s; } .ds-toggle:hover { border-color: var(--color-ink); } .ds-toggle[aria-pressed=\"true\"] { border-color: var(--color-ink); background: var(--color-ink); color: var(--color-plate-light); } .ds-toggle:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ingredient Chips",
+      "kind": "chip",
+      "refersTo": "chip-used",
+      "description": "On a meal card: filled for ingredients from the list, outlined for ones still needed.",
+      "html": "<div class=\"ds-chip-bg\"><span class=\"ds-chip-used\">tomato</span><span class=\"ds-chip-used\">egg</span><span class=\"ds-chip-extra\">olive oil</span></div>",
+      "css": ".ds-chip-bg { background: var(--color-plate-light); padding: 24px; border-radius: 8px; display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--font-sans); } .ds-chip-used, .ds-chip-extra { border-radius: 9999px; padding: 4px 12px; font-size: 14px; font-weight: 500; } .ds-chip-used { background: var(--color-forest-900); color: var(--color-plate-light); } .ds-chip-extra { border: 1px solid var(--color-ink-soft); color: var(--color-ink); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Logo and three pill links on the forest ground; the current page gets a filled pill.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-brand\" href=\"#\"><svg width=\"28\" height=\"28\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M4 11V7a3 3 0 0 1 3-3h4M21 4h4a3 3 0 0 1 3 3v4M28 21v4a3 3 0 0 1-3 3h-4M11 28H7a3 3 0 0 1-3-3v-4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"16\" r=\"5\" fill=\"var(--color-saffron)\"/></svg> MealVision</a><ul class=\"ds-nav-links\"><li><a class=\"ds-nav-link ds-nav-link-active\" href=\"#\">Identify</a></li><li><a class=\"ds-nav-link\" href=\"#\">How it works</a></li><li><a class=\"ds-nav-link\" href=\"#\">Contact</a></li></ul></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--color-forest-900); padding: 20px 32px; font-family: var(--font-sans); } .ds-nav-brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; letter-spacing: -0.025em; color: var(--color-plate); text-decoration: none; } .ds-nav-links { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; } .ds-nav-link { display: block; border-radius: 9999px; padding: 8px 16px; font-weight: 500; color: var(--color-moss); text-decoration: none; transition: color 0.2s, background-color 0.2s; } .ds-nav-link:hover { color: var(--color-plate-light); } .ds-nav-link-active { background: var(--color-forest-700); color: var(--color-plate-light); } .ds-nav-link:focus-visible, .ds-nav-brand:focus-visible { outline: 3px solid var(--color-saffron); outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Ingredient List",
+      "kind": "custom",
+      "description": "Hairline-divided rows: name, tabular confidence figure and a round remove button.",
+      "html": "<div class=\"ds-list-bg\"><ul class=\"ds-list\"><li class=\"ds-list-row\"><span class=\"ds-list-name\">tomato</span><span class=\"ds-list-figure\">94% · seen 2×</span><button class=\"ds-list-remove\" aria-label=\"Remove tomato\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button></li><li class=\"ds-list-row\"><span class=\"ds-list-name\">egg</span><span class=\"ds-list-figure\">88%</span><button class=\"ds-list-remove\" aria-label=\"Remove egg\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button></li><li class=\"ds-list-row\"><span class=\"ds-list-name\">onion</span><span class=\"ds-list-figure\">added by hand</span><button class=\"ds-list-remove\" aria-label=\"Remove onion\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button></li></ul></div>",
+      "css": ".ds-list-bg { background: var(--color-plate); padding: 24px; border-radius: 12px; font-family: var(--font-sans); color: var(--color-ink); } .ds-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-plate-dark); border-bottom: 1px solid var(--color-plate-dark); } .ds-list-row { display: flex; align-items: center; gap: 12px; padding: 8px 0 8px 4px; transition: background-color 0.15s; } .ds-list-row + .ds-list-row { border-top: 1px solid var(--color-plate-dark); } .ds-list-row:hover { background: var(--color-plate-light); } .ds-list-name { flex: 1; min-width: 0; font-size: 18px; font-weight: 600; } .ds-list-figure { font-size: 14px; font-weight: 500; color: var(--color-ink-soft); font-variant-numeric: tabular-nums; } .ds-list-remove { display: grid; place-items: center; width: 36px; height: 36px; border: none; border-radius: 9999px; background: transparent; color: var(--color-ink-soft); cursor: pointer; } .ds-list-remove:hover { background: var(--color-plate-dark); color: var(--color-vermilion-deep); } .ds-list-remove:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; }"
+    },
+    {
+      "name": "Detection Box",
+      "kind": "custom",
+      "refersTo": "detection-tag",
+      "description": "A vermilion box and tag drawn over a photo for each item the model found.",
+      "html": "<div class=\"ds-detect\"><div class=\"ds-detect-box\"><span class=\"ds-detect-tag\">tomato 94%</span></div></div>",
+      "css": ".ds-detect { position: relative; aspect-ratio: 4 / 3; max-width: 360px; overflow: hidden; border-radius: 6px; background: var(--color-plate-dark); font-family: var(--font-sans); } .ds-detect-box { position: absolute; left: 22%; top: 30%; width: 46%; height: 48%; border: 2px solid var(--color-vermilion); border-radius: 4px; transition: opacity 0.2s; } .ds-detect-tag { position: absolute; left: -2px; bottom: 100%; white-space: nowrap; border-radius: 4px; background: var(--color-vermilion-deep); padding: 2px 6px; font-size: 14px; font-weight: 600; color: #fff; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Specimen Plate",
+      "kind": "custom",
+      "refersTo": "plate",
+      "description": "The signature plate: leader lines run from each specimen to a tag with its name and confidence.",
+      "html": "<figure class=\"ds-specimen\"><div class=\"ds-specimen-stage\"><div class=\"ds-specimen-photo\"></div><svg class=\"ds-specimen-lines\" viewBox=\"0 0 100 52\" aria-hidden=\"true\"><polyline class=\"ds-specimen-leader\" points=\"40,18 26.5,14 23,14\" pathLength=\"1\" fill=\"none\" stroke-width=\"2\" stroke-linejoin=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"40\" cy=\"18\" r=\"0.9\" fill=\"var(--color-vermilion)\"/><circle cx=\"40\" cy=\"18\" r=\"0.35\" fill=\"#fff\"/><polyline class=\"ds-specimen-leader ds-specimen-leader-2\" points=\"62,34 73.5,38 77,38\" pathLength=\"1\" fill=\"none\" stroke-width=\"2\" stroke-linejoin=\"round\" vector-effect=\"non-scaling-stroke\"/><circle cx=\"62\" cy=\"34\" r=\"0.9\" fill=\"var(--color-vermilion)\"/><circle cx=\"62\" cy=\"34\" r=\"0.35\" fill=\"#fff\"/></svg><p class=\"ds-specimen-tag ds-specimen-tag-left\"><span class=\"ds-specimen-name\">tomato</span><span class=\"ds-specimen-conf\">94% confident</span></p><p class=\"ds-specimen-tag ds-specimen-tag-right\"><span class=\"ds-specimen-name\">egg</span><span class=\"ds-specimen-conf\">88% confident</span></p></div><figcaption class=\"ds-specimen-caption\"><b>Plate 1.</b> A sample photo.</figcaption></figure>",
+      "css": ".ds-specimen { margin: 0; border-radius: 12px; background: var(--color-plate); padding: 24px; box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.7); font-family: var(--font-sans); } .ds-specimen-stage { position: relative; aspect-ratio: 100 / 52; } .ds-specimen-photo { position: absolute; top: 0; left: 24%; width: 52%; height: 100%; border-radius: 6px; background: var(--color-plate-dark); } .ds-specimen-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; } .ds-specimen-leader { stroke: var(--color-vermilion); } .ds-specimen-tag { position: absolute; margin: 0; translate: 0 -50%; line-height: 1.25; } .ds-specimen-tag-left { top: 26.9%; right: 78%; text-align: right; } .ds-specimen-tag-right { top: 73.1%; left: 78%; text-align: left; } .ds-specimen-name { display: block; font-size: 18px; font-weight: 700; color: var(--color-ink); } .ds-specimen-conf { display: block; font-size: 14px; font-weight: 500; color: var(--color-vermilion-deep); font-variant-numeric: tabular-nums; } .ds-specimen-caption { margin-top: 16px; font-size: 14px; color: var(--color-ink-soft); } .ds-specimen-caption b { color: var(--color-ink); } @keyframes ds-draw-line { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } } @media (prefers-reduced-motion: no-preference) { .ds-specimen-leader { stroke-dasharray: 1; animation: ds-draw-line 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.35s backwards; } .ds-specimen-leader-2 { animation-delay: 0.51s; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Guide Plate",
+    "overview": "Detection is treated as identification. The site reads like a field guide to your fridge: a dark forest green cover, and pale celadon plates laid on it that hold every piece of working content. On a plate, each ingredient the model finds is marked in vermilion, either with a box and a small tag or with a leader line running out to its name and confidence figure. Saffron is kept for the one action that moves the visitor forward.\n\nThe system is dense where it shows evidence and quiet everywhere else. One typeface, Bricolage Grotesque, carries everything from the 92px headline to the 12px box tag; hierarchy comes from weight, width and size, not from a second family. Confidence figures, times and counts use tabular numerals so columns of numbers line up. Surfaces are flat. Depth comes from the step between the green ground and the pale plates, with a single soft shadow under the hero plate and a hard saffron edge under the primary button.\n\nMotion is small and tied to meaning: leader lines draw outward from each ingredient and their tags settle in after them, loading states pulse softly, and controls shift by one pixel when pressed. All of it is switched off when the visitor prefers reduced motion.",
+    "keyCharacteristics": [
+      "Forest green ground (`forest-900`) with pale celadon plates (`plate`, `plate-light`) as every working surface.",
+      "Vermilion marks only what the model found or what went wrong; saffron marks only the primary action and focus.",
+      "One variable typeface throughout, with tabular figures for every number.",
+      "Pill-shaped controls, gently rounded plates, 2px outlines.",
+      "Lists and tables separated by hairlines, not by boxes inside boxes.",
+      "Real model output (boxes, labels, confidence) shown as the main image, not hidden."
+    ],
+    "rules": [
+      {
+        "name": "The One Saffron Rule",
+        "body": "Each view has one saffron-filled button. Everything else that needs a button uses an outline or an underline.",
+        "section": "colors"
+      },
+      {
+        "name": "The Vermilion Means Found Rule",
+        "body": "Vermilion belongs to the model's output and to errors. It is never a decorative accent, a heading colour or a button fill.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Grounds Rule",
+        "body": "Text on forest uses `plate`, `plate-light` or `moss`. Text on a plate uses `ink` or `ink-soft`. The two sets are not mixed.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "No second typeface. Contrast comes from weight 400 against 700 and 800, and from the 96% width on display sizes.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Any number a visitor might compare (confidence, minutes, counts) is set with tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Plate Rule",
+        "body": "Plates, cards, fields and chips have no shadow. Separation is a change of tone or a hairline.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put all working content on a plate (`plate` or `plate-light`) and keep the forest ground for the cover, navigation and reference bands.",
+      "Do keep one saffron-filled button per view and use the outline or quiet button for everything else.",
+      "Do show the model's real boxes, labels and confidence figures wherever a detection is pictured.",
+      "Do set every comparable number with tabular numerals.",
+      "Do make controls full pills and surfaces rounded rectangles at 12px, 8px, 6px or 4px.",
+      "Do use 2px solid outlines for controls and 2px dashed outlines for places where something can be added.",
+      "Do separate rows with 1px hairlines: `plate-dark` on plates, `forest-700` on forest.",
+      "Do use `cubic-bezier(0.16, 1, 0.3, 1)` for entrances and 150 to 200ms ease-out for state changes, and keep all animation inside the reduced-motion guard.",
+      "Do keep the focus outline at 3px with a 3px offset: saffron on forest, ink on plates.",
+      "Do give every loading, empty and failed state its own plain sentence in place, so a failed recipe or picture never blocks the rest of the result."
+    ],
+    "donts": [
+      "Don't use vermilion for decoration, headings or button fills; it means \"the model found this\" or \"this went wrong\".",
+      "Don't add a second typeface, a monospace face or italic display type.",
+      "Don't add shadows to plates, cards, fields or chips; the only shadows are the hero plate drop and the primary button edge.",
+      "Don't put pale text colours on a plate or ink on the forest ground.",
+      "Don't use gradients, glass blur or glow effects; none exist in the system.",
+      "Don't nest outlined boxes inside outlined boxes; use a tone change or a hairline.",
+      "Don't square off buttons or round plates into pills.",
+      "Don't replace the home page's specimen plate with a headline, button and screenshot hero or a row of three feature cards."
+    ]
+  }
+}

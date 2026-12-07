@@ -53,6 +53,8 @@ export default function Identify() {
   const [meals, setMeals] = useState<{
     status: 'idle' | 'loading' | 'done' | 'error'
     items: Meal[]
+    /** Entries the recipe model left out because they are not food. */
+    ignored?: string[]
     error?: string
     /** The ingredient list the current results were written for. */
     basis?: string
@@ -232,7 +234,7 @@ export default function Identify() {
         [...diets],
         mealType,
       )
-      setMeals({ status: 'done', items: result.meals, basis })
+      setMeals({ status: 'done', items: result.meals, ignored: result.ignored ?? [], basis })
     } catch (error) {
       setMeals({
         status: 'error',
@@ -552,6 +554,12 @@ export default function Identify() {
               {stale && (
                 <p className="mt-3 font-medium text-ink-soft">
                   Your list or preferences changed since these were written.
+                </p>
+              )}
+              {!!meals.ignored?.length && (
+                <p className="mt-3 font-medium text-ink-soft">
+                  Left out because {meals.ignored.length === 1 ? 'it is' : 'they are'} not food:{' '}
+                  <span className="font-bold text-ink">{meals.ignored.join(', ')}</span>.
                 </p>
               )}
               <div className="mt-6 space-y-5">

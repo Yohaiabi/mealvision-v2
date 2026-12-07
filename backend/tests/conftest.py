@@ -8,7 +8,7 @@ os.environ["PRELOAD_MODEL"] = "false"
 
 from app.deps import get_meal_service, limiter  # noqa: E402
 from app.main import app  # noqa: E402
-from app.schemas import Meal  # noqa: E402
+from app.schemas import Meal, MealsResponse  # noqa: E402
 
 ASSETS = Path(__file__).parent / "assets"
 
@@ -21,7 +21,7 @@ class FakeMealService:
 
     async def generate(self, request, count=3):
         self.last_request = request
-        return [
+        return MealsResponse(meals=[
             Meal(
                 name="Tomato Pasta",
                 description="A quick pasta.",
@@ -31,7 +31,7 @@ class FakeMealService:
                 extra_ingredients=[],
                 steps=["Boil the pasta.", "Add the sauce."],
             )
-        ]
+        ])
 
 
 @pytest.fixture

@@ -6,7 +6,12 @@ from fastapi.concurrency import run_in_threadpool
 from app.deps import get_image_service, get_meal_service, limiter
 from app.schemas import MealName, MealsRequest, MealsResponse
 from app.services.images import ImageService, ImageServiceUnavailable
-from app.services.meals import MealRateLimited, MealService, MealServiceUnavailable
+from app.services.meals import (
+    MealRateLimited,
+    MealService,
+    MealServiceUnavailable,
+    NoEdibleIngredients,
+)
 
 router = APIRouter(prefix="/api", tags=["meals"])
 
@@ -20,14 +25,17 @@ async def generate_meals(
 ):
     """Suggest meals for a list of ingredients. Photos are fetched separately."""
     try:
-        meals = await service.generate(body)
+        return await service.generate(body)
+    except NoEdibleIngredients as exc:
+        raise HTTPException(
+            422, "Nothing on the list looks like food. Add an ingredient you can cook with."
+        ) from exc
     except MealRateLimited as exc:
         raise HTTPException(
             429, "Too many recipe requests right now. Please try again in a minute."
         ) from exc
     except MealServiceUnavailable as exc:
         raise HTTPException(503, str(exc)) from exc
-    return MealsResponse(meals=meals)
 
 
 @router.get("/meal-image", responses={200: {"content": {"image/jpeg": {}}}})

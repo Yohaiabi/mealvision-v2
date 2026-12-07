@@ -46,6 +46,26 @@ def test_meals_rejects_prompt_injection_text(client, fake_meals):
     assert response.status_code == 422
 
 
+def test_meals_with_nothing_edible_is_a_clear_error(client):
+    from app.deps import get_meal_service
+    from app.main import app
+    from app.services.meals import NoEdibleIngredients
+
+    class NothingEdible:
+        configured = True
+
+        async def generate(self, request, count=3):
+            raise NoEdibleIngredients()
+
+    app.dependency_overrides[get_meal_service] = lambda: NothingEdible()
+    try:
+        response = client.post("/api/meals", json={"ingredients": ["hammer"]})
+    finally:
+        app.dependency_overrides.clear()
+    assert response.status_code == 422
+    assert "food" in response.json()["detail"]
+
+
 def test_meals_rejects_unknown_diet(client, fake_meals):
     response = client.post("/api/meals", json={"ingredients": ["tomato"], "diets": ["carnivore"]})
     assert response.status_code == 422

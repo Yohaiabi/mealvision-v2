@@ -14,8 +14,9 @@ class Settings(BaseSettings):
     gemini_model: str = "gemini-2.5-flash-lite"
 
     # Meal photos
-    hugging_face_token: str = ""
-    image_model: str = "stabilityai/stable-diffusion-xl-base-1.0"
+    cloudflare_account_id: str = ""
+    cloudflare_api_token: str = ""
+    image_model: str = "@cf/black-forest-labs/flux-1-schnell"
 
     # Detection
     yolo_weights: Path = BACKEND_DIR / "weights" / "best.pt"

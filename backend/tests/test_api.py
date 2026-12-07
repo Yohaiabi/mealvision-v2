@@ -53,3 +53,41 @@ def test_meals_rejects_unknown_diet(client, fake_meals):
 
 def test_meal_image_rejects_bad_name(client):
     assert client.get("/api/meal-image", params={"name": "pasta; DROP TABLE"}).status_code == 422
+
+
+def test_meal_image_returns_jpeg_and_caches(monkeypatch):
+    import base64
+    import io
+
+    import httpx
+    from PIL import Image
+
+    from app.services.images import ImageService
+
+    buffer = io.BytesIO()
+    Image.new("RGB", (8, 8), "red").save(buffer, format="PNG")
+    payload = {"result": {"image": base64.b64encode(buffer.getvalue()).decode()}}
+    calls = []
+
+    def fake_post(url, **kwargs):
+        calls.append(url)
+        return httpx.Response(200, json=payload, request=httpx.Request("POST", url))
+
+    monkeypatch.setattr(httpx, "post", fake_post)
+    service = ImageService("acct", "token", "@cf/some/model")
+
+    first = service.generate("Tomato Pasta")
+    second = service.generate("tomato pasta")
+
+    assert first[:3] == b"\xff\xd8\xff"  # JPEG magic bytes
+    assert first == second
+    assert len(calls) == 1 and "/accounts/acct/ai/run/@cf/some/model" in calls[0]
+
+
+def test_meal_image_unconfigured_is_unavailable():
+    import pytest
+
+    from app.services.images import ImageService, ImageServiceUnavailable
+
+    with pytest.raises(ImageServiceUnavailable):
+        ImageService("", "", "@cf/some/model").generate("Tomato Pasta")

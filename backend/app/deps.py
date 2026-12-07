@@ -29,4 +29,4 @@ def get_meal_service() -> MealService:
 @lru_cache
 def get_image_service() -> ImageService:
     s = get_settings()
-    return ImageService(s.hugging_face_token, s.image_model)
+    return ImageService(s.cloudflare_account_id, s.cloudflare_api_token, s.image_model)

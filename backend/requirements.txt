@@ -24,13 +24,11 @@ fsspec==2026.9.0
 google-auth==2.63.3
 google-genai==2.33.0
 h11==0.16.0
-hf-xet==1.8.0
 httpcore==1.0.9
 httpcore2==2.14.0
 httptools==0.9.0
 httpx==0.29.0
 httpx2==2.14.0
-huggingface_hub==2.6.0
 idna==3.21
 iniconfig==2.3.1
 Jinja2==3.1.6

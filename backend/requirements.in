@@ -17,8 +17,7 @@ pillow
 
 # Recipes and meal photos
 google-genai
-huggingface_hub
+httpx
 
 # Tests
 pytest
-httpx

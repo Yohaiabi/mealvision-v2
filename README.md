@@ -3,7 +3,7 @@
 Point a camera at your ingredients and get meal ideas.
 
 A YOLO model detects the ingredients in a photo or short video, Gemini turns
-them into recipes, and Stable Diffusion XL illustrates each meal.
+them into recipes, and FLUX (on Cloudflare Workers AI) illustrates each meal.
 
 This is a rebuild of a Data Science final project at the Max Stern Yezreel
 Valley College, originally built together with Jeries Qanaza.

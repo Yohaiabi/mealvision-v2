@@ -1,9 +1,10 @@
 // In production the site proxies /api to the API host (see vercel.json), so
 // requests stay on the site's own origin. Some network filters block the raw
 // API hostname, and same-origin calls are not affected by that.
-const API_BASE = (
-  import.meta.env.VITE_API_BASE ?? (import.meta.env.DEV ? 'http://localhost:8000' : '')
-).replace(/\/$/, '')
+// VITE_API_BASE only applies to local development.
+const API_BASE = import.meta.env.DEV
+  ? (import.meta.env.VITE_API_BASE ?? 'http://localhost:8000').replace(/\/$/, '')
+  : ''
 
 export type Box = { x1: number; y1: number; x2: number; y2: number }
 export type Detection = { label: string; confidence: number; box: Box }

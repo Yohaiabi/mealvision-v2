@@ -29,4 +29,7 @@ Import the repository in Vercel with:
 
 - Root directory: `frontend`
 - Framework preset: Vite
-- Environment variable: `VITE_API_BASE=https://<API_DOMAIN>`
+- No environment variables. `frontend/vercel.json` proxies `/api/*` to the API
+  host, so the browser only talks to the site's own address. Put your
+  `API_DOMAIN` in that rewrite. (Some ISP security filters block wildcard DNS
+  hostnames such as sslip.io, which breaks direct calls from the browser.)

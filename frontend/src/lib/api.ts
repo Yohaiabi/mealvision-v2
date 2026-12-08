@@ -104,14 +104,6 @@ export function suggestMeals(ingredients: string[], diets: Diet[], mealType: Mea
   })
 }
 
-export function sendContact(name: string, email: string, message: string) {
-  return request<{ status: string }>('/api/contact', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ name, email, message }),
-  })
-}
-
 /** The API accepts only letters, spaces and a few separators in a meal name. */
 export function mealImageUrl(name: string) {
   const safe = Array.from(name)

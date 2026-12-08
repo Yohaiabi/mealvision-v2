@@ -39,11 +39,10 @@ The detection model is the owner's own: a YOLOv10s network trained on a custom d
 - `POST /api/detect-video`: video in; ingredients across sampled frames and a thumbnail with boxes out.
 - `POST /api/meals`: ingredients, optional diets (vegan, vegetarian, pescetarian, gluten-free, keto, halal, kosher) and meal type (breakfast, lunch, dinner, snack) in; three meals out, each with time, difficulty, used and extra ingredients, and steps.
 - `GET /api/meal-image?name=`: generated JPEG for a meal; may return 503.
-- `POST /api/contact`: contact form; may be unconfigured.
+- `POST /api/contact`: sends a contact email; the site does not use it (the Contact page links to LinkedIn and GitHub).
 - Upload limits: 10 MB per image, 30 MB per video. Endpoints are rate limited per client.
 - The 36 detectable classes: apple, avocado, banana, beans, beef steak, bell pepper, bread, canned tuna, carrot, cauliflower, cheese, chicken breast, chicken drumstick, chicken wing, chocolate, corn, crunch cereal, cucumber, edamame, egg, eggplant, fish, french fries, malawach, peanut butter, peas, penne pasta, potato, rice, salmon fish, spaghetti, spiral pasta, strawberry, tomato, tortilla, trix cereal.
 - English only.
-- Undecided: the production API host and whether the contact form will be enabled.
 
 ## Brand Commitments
 

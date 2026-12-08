@@ -37,7 +37,7 @@ Interactive API docs: http://localhost:8000/docs
 | `POST /api/detect-video` | Video in, ingredients across sampled frames out |
 | `POST /api/meals` | Ingredients and preferences in, recipes out |
 | `GET /api/meal-image?name=` | Generated photo for a meal |
-| `POST /api/contact` | Contact form |
+| `POST /api/contact` | Contact email (not used by the site) |
 | `GET /health`, `GET /health/deep` | Liveness and full dependency check |
 
 Run the tests with `pytest`.
@@ -61,7 +61,7 @@ The app opens on http://localhost:5173 and expects the backend to be running.
 | `/` | What the project does, shown with real model output |
 | `/identify` | Add a photo or video, correct the ingredient list, get meals |
 | `/about` | How the system works and what it cannot do |
-| `/contact` | Contact form |
+| `/contact` | Contact links |
 
 The sample photo and meal picture in `frontend/src/assets` are AI-generated
 (FLUX.1 schnell). The detections and recipe shown with them are the system's
